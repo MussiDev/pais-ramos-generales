@@ -1,0 +1,2 @@
+# Read by Railway's builder (Railpack): unknown URLs answer 404 instead of the home page with a 200.
+index_fallback: false

@@ -16,6 +16,10 @@ Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   "Río Negro y Chubut" with seven Conservas Puerto Madryn products under a new
   "Conservas de mar" pantry category.
 
+### Changed
+- Prepared for Railway static hosting (no running container): `Staticfile` keeps unknown URLs answering
+  404 instead of the home page.
+
 ### Fixed
 - Section titles lost the space between the lead and the italic emphasis ("país,en tu mesa").
 - [FIX-001] Site contact email no longer ships as a `[EMAIL]` placeholder in the JSON-LD structured
