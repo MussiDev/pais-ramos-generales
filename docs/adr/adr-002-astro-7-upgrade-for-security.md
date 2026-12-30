@@ -15,7 +15,7 @@ out suppressing:
 - Transitive dependencies of `@lhci/cli` 0.15.1, the latest release: High advisories in `tmp`
   and `extract-zip`, Moderate in `qs` and `uuid`.
 
-The spec summary (`docs/ddw/specs/spec-FEAT-001.md`) names "Astro 5". It can't be edited in CODE.
+The FEAT-001 spec summary (removed from the tree; see Git history) names "Astro 5". It can't be edited in CODE.
 
 ## Options considered
 

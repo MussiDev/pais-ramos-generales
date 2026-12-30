@@ -7,7 +7,7 @@
 | Status | Accepted |
 
 ## Context
-NFR-02 in `docs/ddw/prd/prd-FEAT-001.md` requires LCP < 2500 ms (Lighthouse mobile). Every
+NFR-02 of the FEAT-001 PRD (removed from the tree; see Git history) requires LCP < 2500 ms (Lighthouse mobile). Every
 other budget passes. LCP stays at a 2580 ms median, even after trimming the font CSS to latin
 subsets and fixing weight mismatches. The page genuinely uses 7–8 Cormorant Garamond and Hanken
 Grotesk faces (~140 KB). The same build without web fonts measures LCP 1508–1738 ms, so the gap
